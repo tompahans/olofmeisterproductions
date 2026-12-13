@@ -163,7 +163,6 @@ export default function Home() {
 
       <footer className="site-footer">
         <a className="wordmark footer-wordmark" href="#top">
-          <span className="wordmark-mark" aria-hidden="true">OP</span>
           <span className="wordmark-name">OLOFMEISTER<br />PRODUCTIONS</span>
         </a>
         <span>ESPORTS. ON AIR. ALL IN.</span>
