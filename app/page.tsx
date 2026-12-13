@@ -1,3 +1,5 @@
+import { LiveIndicator } from "./components/live-indicator";
+
 const capabilities = [
   {
     number: "01",
@@ -35,7 +37,7 @@ const approach = [
   {
     number: "01",
     title: "Map the competition",
-    description: "We get to know your game, tournament format, audience, and what the show needs to deliver.",
+    description: "I get to know your game, tournament format, audience, and what the show needs to deliver.",
   },
   {
     number: "02",
@@ -45,7 +47,7 @@ const approach = [
   {
     number: "03",
     title: "Go live, stay sharp",
-    description: "We call the show, follow the action, and adapt as the competition unfolds.",
+    description: "I call the show, follow the action, and adapt as the competition unfolds.",
   },
 ];
 
@@ -60,9 +62,10 @@ export default function Home() {
         <nav className="main-nav" aria-label="Main navigation">
           <a href="#capabilities">What I do</a>
           <a href="#approach">How I work</a>
+          <LiveIndicator />
           <a className="nav-contact" href="#contact">Let&apos;s talk <span aria-hidden="true">↗</span></a>
         </nav>
-        <span className="header-index">ESPORTS LIVE PRODUCTION<br />STOCKHOLM / EVERYWHERE</span>
+        <span className="header-index">ESPORTS LIVE PRODUCTION<br />STOCKHOLM / HYBRID</span>
       </header>
 
       <section className="hero" id="top" aria-labelledby="hero-title">
@@ -70,7 +73,7 @@ export default function Home() {
         <div className="hero-shade" />
         <div className="hero-topline">
           <span>ESPORTS LIVE PRODUCTION</span>
-          <span>STOCKHOLM · EVERYWHERE</span>
+          <span>STOCKHOLM · HYBRID</span>
         </div>
         <div className="hero-content">
           <p className="eyebrow"><span className="eyebrow-dot" /> BUILT FOR THE BIG STAGE</p>
