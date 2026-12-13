@@ -56,13 +56,13 @@ export default function Home() {
     <main>
       <header className="site-header">
         <a className="wordmark" href="#top" aria-label="Olofmeister Productions home">
-          <span className="wordmark-mark" aria-hidden="true">O.</span>
+          
           <span className="wordmark-name">OLOFMEISTER<br />PRODUCTIONS</span>
         </a>
+        <LiveIndicator />
         <nav className="main-nav" aria-label="Main navigation">
           <a href="#capabilities">What I do</a>
           <a href="#approach">How I work</a>
-          <LiveIndicator />
           <a className="nav-contact" href="#contact">Let&apos;s talk <span aria-hidden="true">↗</span></a>
         </nav>
         <span className="header-index">ESPORTS LIVE PRODUCTION<br />STOCKHOLM / HYBRID</span>
@@ -163,7 +163,7 @@ export default function Home() {
 
       <footer className="site-footer">
         <a className="wordmark footer-wordmark" href="#top">
-          <span className="wordmark-mark" aria-hidden="true">O.</span>
+          <span className="wordmark-mark" aria-hidden="true">OP</span>
           <span className="wordmark-name">OLOFMEISTER<br />PRODUCTIONS</span>
         </a>
         <span>ESPORTS. ON AIR. ALL IN.</span>

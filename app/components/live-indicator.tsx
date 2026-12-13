@@ -71,8 +71,11 @@ export function LiveIndicator() {
       aria-label={`Watch ${status.channelLogin} live on Twitch (opens in a new tab)`}
     >
       <span className="live-indicator-dot" aria-hidden="true" />
-      <span className="live-indicator-label">LIVE RIGHT NOW</span>
-      <span className="live-indicator-arrow" aria-hidden="true">↗</span>
+      <span className="live-indicator-label">
+        <span>CURRENTLY</span>
+        <span className="live-indicator-extra">LIVE</span>
+      </span>
+     
     </a>
   );
 }
